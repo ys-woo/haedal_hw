@@ -1,0 +1,27 @@
+body {
+    background-color: #f0f8ff; /* 연한 하늘색 */
+    font-family: Arial, sans-serif;
+}
+
+#main-title {
+    color: darkblue;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.info {
+    color: darkgreen;
+    font-size: 18px;
+    margin: 5px 0;
+}
+
+.highlight {
+    font-weight: bold;
+    color: crimson;
+}
+
+#profile-img {
+    border: 3px solid gray;
+    border-radius: 15px;
+    width: 200px;
+}
